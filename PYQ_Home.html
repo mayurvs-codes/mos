@@ -128,6 +128,12 @@ details.idxm>summary::before,details.idxm[open]>summary::before{width:auto;heigh
 }
 @media (max-width:700px){:root{--navh:92px}.top{height:var(--navh)}.top .row1,.top .row2{padding:6px 8px;gap:4px}.top .row1 a,.top .row1 .off{padding:6px 8px}.top .idxm>summary{padding:6px 9px;font-size:13px}}
 @media print{body.has-idx{padding-left:0}.idx{display:none!important}}
+p.rel{font-size:.85em;opacity:.85;margin:4px 0}
+details.show>summary{border:1px solid var(--u);border-radius:8px;padding:7px 16px;margin:6px 0;min-height:36px;cursor:pointer;user-select:none}
+details.show>summary::before{display:none}
+details.show>summary .h,details.show[open]>summary .s{display:none}
+details.show[open]>summary .h{display:inline}
+@media print{details.show::details-content{content-visibility:visible;display:block}}
 @media print{.top,.jump,.fab{display:none}body{font-size:12pt;background:#fff;color:#000}.q,.box{break-inside:avoid;box-shadow:none}details>summary{display:none}}
 .sbars{margin:10px 0 16px}
 .sbar{display:grid;grid-template-columns:minmax(0,17em) minmax(60px,1fr) 3.6em;gap:10px;align-items:center;margin:6px 0}
@@ -205,9 +211,10 @@ table.t-wide.t10 math{font-size:1em}
 .fig{margin:14px auto;text-align:center}.fig svg{max-width:100%;height:auto}.fig figcaption{font-size:14px;color:var(--mut)}
 .fig svg text{fill:var(--fg)}
 .fig{margin:24px auto}
-:root{--u:#4a5560}</style></head><body id="top" class="has-idx"><nav class="top"><div class="row1"><a href="index.html">Home</a><a href="Unit-1_Notes.html"><span class="lg">Unit </span><span class="sh">U</span>1</a><a href="Unit-2_Notes.html"><span class="lg">Unit </span><span class="sh">U</span>2</a><a href="Unit-3_Notes.html"><span class="lg">Unit </span><span class="sh">U</span>3</a><a href="Unit-4_Notes.html"><span class="lg">Unit </span><span class="sh">U</span>4</a><a href="PYQ_Home.html" class="on">PYQ</a><details class="idxm"><summary></summary><div class="idxp"><b>On this page</b><a class="i2" href="#g-unit-1-axial-loading-stress-and-strain">Unit 1: Axial Loading, Stress and Strain</a><a class="i2" href="#g-unit-2-shear-force-bending-moment-and-be">Unit 2: Shear Force, Bending Moment and Bending Stresses</a><a class="i2" href="#g-unit-3-beam-deflection-columns-and-torsi">Unit 3: Beam Deflection, Columns and Torsion</a><a class="i2" href="#g-unit-4-stress-transformation-pressure-ve">Unit 4: Stress Transformation, Pressure Vessels and Energy Methods</a></div></details></div><div class="row2"><a href="PYQ_Home.html" class="on">Topics</a><a href="PYQ_Statistics.html"><span class="lg">Statistics</span><span class="sh">Stats</span></a><a href="PYQ_Unit-1.html"><span class="lg">Unit 1 PYQs</span><span class="sh">U1</span></a><a href="PYQ_Unit-2.html"><span class="lg">Unit 2 PYQs</span><span class="sh">U2</span></a><a href="PYQ_Unit-3.html"><span class="lg">Unit 3 PYQs</span><span class="sh">U3</span></a><a href="PYQ_Unit-4.html"><span class="lg">Unit 4 PYQs</span><span class="sh">U4</span></a></div></nav><aside class="idx"><b>On this page</b><a class="i2" href="#g-unit-1-axial-loading-stress-and-strain">Unit 1: Axial Loading, Stress and Strain</a><a class="i2" href="#g-unit-2-shear-force-bending-moment-and-be">Unit 2: Shear Force, Bending Moment and Bending Stresses</a><a class="i2" href="#g-unit-3-beam-deflection-columns-and-torsi">Unit 3: Beam Deflection, Columns and Torsion</a><a class="i2" href="#g-unit-4-stress-transformation-pressure-ve">Unit 4: Stress Transformation, Pressure Vessels and Energy Methods</a></aside><main><h1>Previous Year Questions</h1><p>Mechanics of Solids (UE25ME241A). 27 end semester papers (2023-2026): 395 question parts, 120 different questions, 120 solved. The numbers show how many different questions each topic has for each marks value.</p><div class="jump"><a href="#g-unit-1-axial-loading-stress-and-strain">Unit 1: Axial Loading, Stress and Strain</a><a href="#g-unit-2-shear-force-bending-moment-and-be">Unit 2: Shear Force, Bending Moment and Bending Stresses</a><a href="#g-unit-3-beam-deflection-columns-and-torsi">Unit 3: Beam Deflection, Columns and Torsion</a><a href="#g-unit-4-stress-transformation-pressure-ve">Unit 4: Stress Transformation, Pressure Vessels and Energy Methods</a></div><p><a href="PYQ_Statistics.html">PYQ statistics: marks by unit and topic, repeats, paper by paper</a></p>
+:root{--u:#4a5560}</style></head><body id="top" class="has-idx"><nav class="top"><div class="row1"><a href="index.html">Home</a><a href="Unit-1_Notes.html"><span class="lg">Unit </span><span class="sh">U</span>1</a><a href="Unit-2_Notes.html"><span class="lg">Unit </span><span class="sh">U</span>2</a><a href="Unit-3_Notes.html"><span class="lg">Unit </span><span class="sh">U</span>3</a><a href="Unit-4_Notes.html"><span class="lg">Unit </span><span class="sh">U</span>4</a><a href="PYQ_Home.html" class="on">PYQ</a><details class="idxm"><summary></summary><div class="idxp"><b>On this page</b><a class="i2" href="#g-unit-1-axial-loading-stress-and-strain">Unit 1: Axial Loading, Stress and Strain</a><a class="i2" href="#g-unit-2-shear-force-bending-moment-and-be">Unit 2: Shear Force, Bending Moment and Bending Stresses</a><a class="i2" href="#g-unit-3-beam-deflection-columns-and-torsi">Unit 3: Beam Deflection, Columns and Torsion</a><a class="i2" href="#g-unit-4-stress-transformation-pressure-ve">Unit 4: Stress Transformation, Pressure Vessels and Energy Methods</a></div></details></div><div class="row2"><a href="PYQ_Home.html" class="on">Topics</a><a href="PYQ_Statistics.html"><span class="lg">Statistics</span><span class="sh">Stats</span></a><a href="PYQ_Older.html">Older</a><a href="PYQ_Unit-1.html"><span class="lg">Unit 1 PYQs</span><span class="sh">U1</span></a><a href="PYQ_Unit-2.html"><span class="lg">Unit 2 PYQs</span><span class="sh">U2</span></a><a href="PYQ_Unit-3.html"><span class="lg">Unit 3 PYQs</span><span class="sh">U3</span></a><a href="PYQ_Unit-4.html"><span class="lg">Unit 4 PYQs</span><span class="sh">U4</span></a></div></nav><aside class="idx"><b>On this page</b><a class="i2" href="#g-unit-1-axial-loading-stress-and-strain">Unit 1: Axial Loading, Stress and Strain</a><a class="i2" href="#g-unit-2-shear-force-bending-moment-and-be">Unit 2: Shear Force, Bending Moment and Bending Stresses</a><a class="i2" href="#g-unit-3-beam-deflection-columns-and-torsi">Unit 3: Beam Deflection, Columns and Torsion</a><a class="i2" href="#g-unit-4-stress-transformation-pressure-ve">Unit 4: Stress Transformation, Pressure Vessels and Energy Methods</a></aside><main><h1>Previous Year Questions</h1><p>Mechanics of Solids (UE25ME241A). 35 end semester papers of the last ten years (2016-2026): 491 question parts, 170 different questions, 170 solved. The numbers show how many different questions each topic has for each marks value.</p><div class="jump"><a href="#g-unit-1-axial-loading-stress-and-strain">Unit 1: Axial Loading, Stress and Strain</a><a href="#g-unit-2-shear-force-bending-moment-and-be">Unit 2: Shear Force, Bending Moment and Bending Stresses</a><a href="#g-unit-3-beam-deflection-columns-and-torsi">Unit 3: Beam Deflection, Columns and Torsion</a><a href="#g-unit-4-stress-transformation-pressure-ve">Unit 4: Stress Transformation, Pressure Vessels and Energy Methods</a></div><p><a href="PYQ_Statistics.html">PYQ statistics: marks by unit and topic, repeats, paper by paper</a></p>
+<p><a href="PYQ_Older.html">Older papers, 2010-2015: questions not asked since</a></p>
 <section class="sec"><h2 id="g-unit-1-axial-loading-stress-and-strain">Unit 1: Axial Loading, Stress and Strain</h2>
-<p><a href="PYQ_Unit-1.html">Open the page</a>: 35 of 35 solved.</p>
+<p><a href="PYQ_Unit-1.html">Open the page</a>: 51 of 51 solved.</p>
 <div class="tsc"><table class="stk">
 <thead>
 <tr>
@@ -223,19 +230,20 @@ table.t-wide.t10 math{font-size:1em}
 </tr>
 </thead>
 <tbody>
-<tr><td data-l="Topic"><a href="PYQ_Unit-1.html#t-axial-members-and-composite-bars">Axial members and composite bars</a></td><td data-l="4m">-</td><td data-l="5m">-</td><td data-l="6m">3</td><td data-l="7m">-</td><td data-l="8m">-</td><td data-l="9m">-</td><td data-l="10m">2</td><td data-l="Total">5</td></tr>
-<tr><td data-l="Topic"><a href="PYQ_Unit-1.html#t-thermal-stresses">Thermal stresses</a></td><td data-l="4m">-</td><td data-l="5m">1</td><td data-l="6m">3</td><td data-l="7m">1</td><td data-l="8m">-</td><td data-l="9m">-</td><td data-l="10m">-</td><td data-l="Total">5</td></tr>
-<tr><td data-l="Topic"><a href="PYQ_Unit-1.html#t-poisson-s-ratio-hooke-s-law-and-volume-c">Poisson's ratio, Hooke's law and volume change</a></td><td data-l="4m">-</td><td data-l="5m">2</td><td data-l="6m">5</td><td data-l="7m">3</td><td data-l="8m">-</td><td data-l="9m">-</td><td data-l="10m">-</td><td data-l="Total">10</td></tr>
-<tr><td data-l="Topic"><a href="PYQ_Unit-1.html#t-elastic-constants-and-bulk-modulus-theor">Elastic constants and bulk modulus (theory)</a></td><td data-l="4m">3</td><td data-l="5m">-</td><td data-l="6m">1</td><td data-l="7m">-</td><td data-l="8m">-</td><td data-l="9m">-</td><td data-l="10m">-</td><td data-l="Total">4</td></tr>
-<tr><td data-l="Topic"><a href="PYQ_Unit-1.html#t-shear-force-and-bending-moment-diagrams">Shear force and bending moment diagrams</a></td><td data-l="4m">-</td><td data-l="5m">1</td><td data-l="6m">3</td><td data-l="7m">1</td><td data-l="8m">5</td><td data-l="9m">1</td><td data-l="10m">-</td><td data-l="Total">11</td></tr>
+<tr><td data-l="Topic"><a href="PYQ_Unit-1.html#t-axial-members-and-composite-bars">Axial members and composite bars</a></td><td data-l="4m">-</td><td data-l="5m">-</td><td data-l="6m">5</td><td data-l="7m">1</td><td data-l="8m">2</td><td data-l="9m">-</td><td data-l="10m">2</td><td data-l="Total">10</td></tr>
+<tr><td data-l="Topic"><a href="PYQ_Unit-1.html#t-thermal-stresses">Thermal stresses</a></td><td data-l="4m">-</td><td data-l="5m">1</td><td data-l="6m">5</td><td data-l="7m">1</td><td data-l="8m">-</td><td data-l="9m">-</td><td data-l="10m">-</td><td data-l="Total">7</td></tr>
+<tr><td data-l="Topic"><a href="PYQ_Unit-1.html#t-poisson-s-ratio-hooke-s-law-and-volume-c">Poisson's ratio, Hooke's law and volume change</a></td><td data-l="4m">-</td><td data-l="5m">2</td><td data-l="6m">7</td><td data-l="7m">3</td><td data-l="8m">-</td><td data-l="9m">-</td><td data-l="10m">-</td><td data-l="Total">12</td></tr>
+<tr><td data-l="Topic"><a href="PYQ_Unit-1.html#t-elastic-constants-and-bulk-modulus-theor">Elastic constants and bulk modulus (theory)</a></td><td data-l="4m">3</td><td data-l="5m">-</td><td data-l="6m">1</td><td data-l="7m">-</td><td data-l="8m">1</td><td data-l="9m">-</td><td data-l="10m">-</td><td data-l="Total">5</td></tr>
+<tr><td data-l="Topic"><a href="PYQ_Unit-1.html#t-shear-force-and-bending-moment-diagrams">Shear force and bending moment diagrams</a></td><td data-l="4m">1</td><td data-l="5m">1</td><td data-l="6m">3</td><td data-l="7m">3</td><td data-l="8m">6</td><td data-l="9m">1</td><td data-l="10m">2</td><td data-l="Total">17</td></tr>
 </tbody>
 </table></div>
 </section><section class="sec"><h2 id="g-unit-2-shear-force-bending-moment-and-be">Unit 2: Shear Force, Bending Moment and Bending Stresses</h2>
-<p><a href="PYQ_Unit-2.html">Open the page</a>: 29 of 29 solved.</p>
+<p><a href="PYQ_Unit-2.html">Open the page</a>: 33 of 33 solved.</p>
 <div class="tsc"><table class="stk">
 <thead>
 <tr>
 <th>Topic</th>
+<th>2m</th>
 <th>3m</th>
 <th>4m</th>
 <th>6m</th>
@@ -246,13 +254,13 @@ table.t-wide.t10 math{font-size:1em}
 </tr>
 </thead>
 <tbody>
-<tr><td data-l="Topic"><a href="PYQ_Unit-2.html#t-bending-stresses">Bending stresses</a></td><td data-l="3m">-</td><td data-l="4m">1</td><td data-l="6m">2</td><td data-l="7m">4</td><td data-l="8m">6</td><td data-l="10m">1</td><td data-l="Total">14</td></tr>
-<tr><td data-l="Topic"><a href="PYQ_Unit-2.html#t-shear-stresses-in-beams">Shear stresses in beams</a></td><td data-l="3m">-</td><td data-l="4m">-</td><td data-l="6m">2</td><td data-l="7m">1</td><td data-l="8m">1</td><td data-l="10m">7</td><td data-l="Total">11</td></tr>
-<tr><td data-l="Topic"><a href="PYQ_Unit-2.html#t-beam-terms-theory">Beam terms (theory)</a></td><td data-l="3m">1</td><td data-l="4m">2</td><td data-l="6m">1</td><td data-l="7m">-</td><td data-l="8m">-</td><td data-l="10m">-</td><td data-l="Total">4</td></tr>
+<tr><td data-l="Topic"><a href="PYQ_Unit-2.html#t-bending-stresses">Bending stresses</a></td><td data-l="2m">-</td><td data-l="3m">-</td><td data-l="4m">1</td><td data-l="6m">2</td><td data-l="7m">4</td><td data-l="8m">7</td><td data-l="10m">2</td><td data-l="Total">16</td></tr>
+<tr><td data-l="Topic"><a href="PYQ_Unit-2.html#t-shear-stresses-in-beams">Shear stresses in beams</a></td><td data-l="2m">-</td><td data-l="3m">-</td><td data-l="4m">-</td><td data-l="6m">2</td><td data-l="7m">1</td><td data-l="8m">1</td><td data-l="10m">8</td><td data-l="Total">12</td></tr>
+<tr><td data-l="Topic"><a href="PYQ_Unit-2.html#t-beam-terms-theory">Beam terms (theory)</a></td><td data-l="2m">1</td><td data-l="3m">1</td><td data-l="4m">2</td><td data-l="6m">1</td><td data-l="7m">-</td><td data-l="8m">-</td><td data-l="10m">-</td><td data-l="Total">5</td></tr>
 </tbody>
 </table></div>
 </section><section class="sec"><h2 id="g-unit-3-beam-deflection-columns-and-torsi">Unit 3: Beam Deflection, Columns and Torsion</h2>
-<p><a href="PYQ_Unit-3.html">Open the page</a>: 29 of 29 solved.</p>
+<p><a href="PYQ_Unit-3.html">Open the page</a>: 43 of 43 solved.</p>
 <div class="tsc"><table class="stk">
 <thead>
 <tr>
@@ -267,17 +275,18 @@ table.t-wide.t10 math{font-size:1em}
 </tr>
 </thead>
 <tbody>
-<tr><td data-l="Topic"><a href="PYQ_Unit-3.html#t-beam-deflection">Beam deflection</a></td><td data-l="4m">3</td><td data-l="5m">-</td><td data-l="6m">1</td><td data-l="7m">-</td><td data-l="8m">6</td><td data-l="10m">3</td><td data-l="Total">13</td></tr>
-<tr><td data-l="Topic"><a href="PYQ_Unit-3.html#t-columns">Columns</a></td><td data-l="4m">-</td><td data-l="5m">1</td><td data-l="6m">3</td><td data-l="7m">1</td><td data-l="8m">1</td><td data-l="10m">-</td><td data-l="Total">6</td></tr>
-<tr><td data-l="Topic"><a href="PYQ_Unit-3.html#t-torsion-of-shafts">Torsion of shafts</a></td><td data-l="4m">-</td><td data-l="5m">2</td><td data-l="6m">5</td><td data-l="7m">-</td><td data-l="8m">2</td><td data-l="10m">1</td><td data-l="Total">10</td></tr>
+<tr><td data-l="Topic"><a href="PYQ_Unit-3.html#t-beam-deflection">Beam deflection</a></td><td data-l="4m">3</td><td data-l="5m">-</td><td data-l="6m">1</td><td data-l="7m">-</td><td data-l="8m">6</td><td data-l="10m">6</td><td data-l="Total">16</td></tr>
+<tr><td data-l="Topic"><a href="PYQ_Unit-3.html#t-columns">Columns</a></td><td data-l="4m">2</td><td data-l="5m">1</td><td data-l="6m">5</td><td data-l="7m">1</td><td data-l="8m">2</td><td data-l="10m">-</td><td data-l="Total">11</td></tr>
+<tr><td data-l="Topic"><a href="PYQ_Unit-3.html#t-torsion-of-shafts">Torsion of shafts</a></td><td data-l="4m">1</td><td data-l="5m">2</td><td data-l="6m">10</td><td data-l="7m">-</td><td data-l="8m">2</td><td data-l="10m">1</td><td data-l="Total">16</td></tr>
 </tbody>
 </table></div>
 </section><section class="sec"><h2 id="g-unit-4-stress-transformation-pressure-ve">Unit 4: Stress Transformation, Pressure Vessels and Energy Methods</h2>
-<p><a href="PYQ_Unit-4.html">Open the page</a>: 27 of 27 solved.</p>
+<p><a href="PYQ_Unit-4.html">Open the page</a>: 43 of 43 solved.</p>
 <div class="tsc"><table class="stk">
 <thead>
 <tr>
 <th>Topic</th>
+<th>4m</th>
 <th>5m</th>
 <th>6m</th>
 <th>8m</th>
@@ -286,9 +295,9 @@ table.t-wide.t10 math{font-size:1em}
 </tr>
 </thead>
 <tbody>
-<tr><td data-l="Topic"><a href="PYQ_Unit-4.html#t-principal-stresses-and-stress-transforma">Principal stresses and stress transformation</a></td><td data-l="5m">-</td><td data-l="6m">6</td><td data-l="8m">3</td><td data-l="10m">1</td><td data-l="Total">10</td></tr>
-<tr><td data-l="Topic"><a href="PYQ_Unit-4.html#t-thin-pressure-vessels">Thin pressure vessels</a></td><td data-l="5m">-</td><td data-l="6m">6</td><td data-l="8m">-</td><td data-l="10m">-</td><td data-l="Total">6</td></tr>
-<tr><td data-l="Topic"><a href="PYQ_Unit-4.html#t-thick-cylinders">Thick cylinders</a></td><td data-l="5m">-</td><td data-l="6m">1</td><td data-l="8m">3</td><td data-l="10m">-</td><td data-l="Total">4</td></tr>
-<tr><td data-l="Topic"><a href="PYQ_Unit-4.html#t-strain-energy">Strain energy</a></td><td data-l="5m">2</td><td data-l="6m">2</td><td data-l="8m">-</td><td data-l="10m">3</td><td data-l="Total">7</td></tr>
+<tr><td data-l="Topic"><a href="PYQ_Unit-4.html#t-principal-stresses-and-stress-transforma">Principal stresses and stress transformation</a></td><td data-l="4m">-</td><td data-l="5m">-</td><td data-l="6m">9</td><td data-l="8m">4</td><td data-l="10m">1</td><td data-l="Total">14</td></tr>
+<tr><td data-l="Topic"><a href="PYQ_Unit-4.html#t-thin-pressure-vessels">Thin pressure vessels</a></td><td data-l="4m">2</td><td data-l="5m">-</td><td data-l="6m">8</td><td data-l="8m">-</td><td data-l="10m">-</td><td data-l="Total">10</td></tr>
+<tr><td data-l="Topic"><a href="PYQ_Unit-4.html#t-thick-cylinders">Thick cylinders</a></td><td data-l="4m">1</td><td data-l="5m">-</td><td data-l="6m">1</td><td data-l="8m">7</td><td data-l="10m">-</td><td data-l="Total">9</td></tr>
+<tr><td data-l="Topic"><a href="PYQ_Unit-4.html#t-strain-energy">Strain energy</a></td><td data-l="4m">1</td><td data-l="5m">2</td><td data-l="6m">4</td><td data-l="8m">-</td><td data-l="10m">3</td><td data-l="Total">10</td></tr>
 </tbody>
 </table></div></section></main><a class="fab" href="#top">Top &uarr;</a></body></html>

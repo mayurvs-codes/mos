@@ -128,6 +128,12 @@ details.idxm>summary::before,details.idxm[open]>summary::before{width:auto;heigh
 }
 @media (max-width:700px){:root{--navh:92px}.top{height:var(--navh)}.top .row1,.top .row2{padding:6px 8px;gap:4px}.top .row1 a,.top .row1 .off{padding:6px 8px}.top .idxm>summary{padding:6px 9px;font-size:13px}}
 @media print{body.has-idx{padding-left:0}.idx{display:none!important}}
+p.rel{font-size:.85em;opacity:.85;margin:4px 0}
+details.show>summary{border:1px solid var(--u);border-radius:8px;padding:7px 16px;margin:6px 0;min-height:36px;cursor:pointer;user-select:none}
+details.show>summary::before{display:none}
+details.show>summary .h,details.show[open]>summary .s{display:none}
+details.show[open]>summary .h{display:inline}
+@media print{details.show::details-content{content-visibility:visible;display:block}}
 @media print{.top,.jump,.fab{display:none}body{font-size:12pt;background:#fff;color:#000}.q,.box{break-inside:avoid;box-shadow:none}details>summary{display:none}}
 .sbars{margin:10px 0 16px}
 .sbar{display:grid;grid-template-columns:minmax(0,17em) minmax(60px,1fr) 3.6em;gap:10px;align-items:center;margin:6px 0}
@@ -205,7 +211,7 @@ table.t-wide.t10 math{font-size:1em}
 .fig{margin:14px auto;text-align:center}.fig svg{max-width:100%;height:auto}.fig figcaption{font-size:14px;color:var(--mut)}
 .fig svg text{fill:var(--fg)}
 .fig{margin:24px auto}
-:root{--u:#7a5bc7}:root{--u:#7a5bc7}</style></head><body id="top" class="has-idx"><nav class="top"><div class="row1"><a href="index.html">Home</a><a href="Unit-1_Notes.html"><span class="lg">Unit </span><span class="sh">U</span>1</a><a href="Unit-2_Notes.html" class="on"><span class="lg">Unit </span><span class="sh">U</span>2</a><a href="Unit-3_Notes.html"><span class="lg">Unit </span><span class="sh">U</span>3</a><a href="Unit-4_Notes.html"><span class="lg">Unit </span><span class="sh">U</span>4</a><a href="PYQ_Home.html">PYQ</a><details class="idxm"><summary></summary><div class="idxp"><b>On this page</b><a class="i2" href="#a-bending">A. Bending</a><a class="i2" href="#b-props">B. Section properties</a><a class="i2" href="#c-shear">C. Shear</a><a class="i2" href="#d-further">D. Further topics</a><a class="i2" href="#methods">Methods: how to solve each question type</a><a class="i2" href="#m1">M1. Stress in a symmetric section</a><a class="i2" href="#m2">M2. Unsymmetric section</a><a class="i2" href="#m3">M3. Safe moment or load</a><a class="i2" href="#m4">M4. Shear stress distribution</a><a class="i2" href="#m5">M5. Fasteners in built-up beams</a></div></details></div><div class="row2"><a href="Unit-2_Notes.html">Notes</a><a href="Unit-2_Formulas-and-Methods.html" class="on"><span class="lg">Formula Sheet</span><span class="sh">Formulas</span></a><a href="Unit-2_Question-Bank-Solved.html"><span class="lg">Question Bank</span><span class="sh">QB</span></a><a href="PYQ_Unit-2.html">PYQs</a><a href="Unit-2_Derivations.html">Derivations</a><a href="Unit-2_Marks.html"><span class="lg">Marks-wise</span><span class="sh">Marks</span></a></div></nav><aside class="idx"><b>On this page</b><a class="i2" href="#a-bending">A. Bending</a><a class="i2" href="#b-props">B. Section properties</a><a class="i2" href="#c-shear">C. Shear</a><a class="i2" href="#d-further">D. Further topics</a><a class="i2" href="#methods">Methods: how to solve each question type</a><a class="i2" href="#m1">M1. Stress in a symmetric section</a><a class="i2" href="#m2">M2. Unsymmetric section</a><a class="i2" href="#m3">M3. Safe moment or load</a><a class="i2" href="#m4">M4. Shear stress distribution</a><a class="i2" href="#m5">M5. Fasteners in built-up beams</a></aside><main><h1>Unit 2: Shear Force, Bending Moment and Bending Stresses - Formula Sheet and Methods</h1><p>Mechanics of Solids (UE25ME241A)</p><div class="jump"><a href="#a-bending">A. Bending</a><a href="#b-props">B. Section properties</a><a href="#c-shear">C. Shear</a><a href="#d-further">D. Further topics</a><a href="#methods">Methods: how to solve each question type</a><a href="#m1">M1. Stress in a symmetric section</a><a href="#m2">M2. Unsymmetric section</a><a href="#m3">M3. Safe moment or load</a><a href="#m4">M4. Shear stress distribution</a><a href="#m5">M5. Fasteners in built-up beams</a></div><p><em>Units: N, mm, MPa.</em></p>
+:root{--u:#7a5bc7}:root{--u:#7a5bc7}</style></head><body id="top" class="has-idx"><nav class="top"><div class="row1"><a href="index.html">Home</a><a href="Unit-1_Notes.html"><span class="lg">Unit </span><span class="sh">U</span>1</a><a href="Unit-2_Notes.html" class="on"><span class="lg">Unit </span><span class="sh">U</span>2</a><a href="Unit-3_Notes.html"><span class="lg">Unit </span><span class="sh">U</span>3</a><a href="Unit-4_Notes.html"><span class="lg">Unit </span><span class="sh">U</span>4</a><a href="PYQ_Home.html">PYQ</a><details class="idxm"><summary></summary><div class="idxp"><b>On this page</b><a class="i2" href="#a-bending">A. Bending</a><a class="i2" href="#b-props">B. Section properties</a><a class="i2" href="#c-shear">C. Shear</a><a class="i2" href="#d-further">D. Further topics</a><a class="i2" href="#methods">Methods: how to solve each question type</a><a class="i2" href="#m1">M1. Stress in a symmetric section</a><a class="i2" href="#m2">M2. Unsymmetric section</a><a class="i2" href="#m3">M3. Safe moment or load</a><a class="i2" href="#m4">M4. Shear stress distribution</a><a class="i2" href="#m5">M5. Fasteners in built-up beams</a></div></details></div><div class="row2"><a href="Unit-2_Notes.html">Notes</a><a href="Unit-2_Formulas-and-Methods.html" class="on"><span class="lg">Formula Sheet</span><span class="sh">Formulas</span></a><a href="Unit-2_Question-Bank-Solved.html"><span class="lg">Question Bank</span><span class="sh">QB</span></a><a href="PYQ_Unit-2.html">PYQs</a><a href="Unit-2_Derivations.html">Derivations</a><a href="Unit-2_Marks.html"><span class="lg">Marks-wise</span><span class="sh">Marks</span></a><a href="Unit-2_Checklist.html">Checklist</a></div></nav><aside class="idx"><b>On this page</b><a class="i2" href="#a-bending">A. Bending</a><a class="i2" href="#b-props">B. Section properties</a><a class="i2" href="#c-shear">C. Shear</a><a class="i2" href="#d-further">D. Further topics</a><a class="i2" href="#methods">Methods: how to solve each question type</a><a class="i2" href="#m1">M1. Stress in a symmetric section</a><a class="i2" href="#m2">M2. Unsymmetric section</a><a class="i2" href="#m3">M3. Safe moment or load</a><a class="i2" href="#m4">M4. Shear stress distribution</a><a class="i2" href="#m5">M5. Fasteners in built-up beams</a></aside><main><h1>Unit 2: Shear Force, Bending Moment and Bending Stresses - Formula Sheet and Methods</h1><p>Mechanics of Solids (UE25ME241A)</p><div class="jump"><a href="#a-bending">A. Bending</a><a href="#b-props">B. Section properties</a><a href="#c-shear">C. Shear</a><a href="#d-further">D. Further topics</a><a href="#methods">Methods: how to solve each question type</a><a href="#m1">M1. Stress in a symmetric section</a><a href="#m2">M2. Unsymmetric section</a><a href="#m3">M3. Safe moment or load</a><a href="#m4">M4. Shear stress distribution</a><a href="#m5">M5. Fasteners in built-up beams</a></div><p><em>Units: N, mm, MPa.</em></p>
 <section class="sec"><h2 id="a-bending">A. Bending</h2>
 <div class="tsc"><table class="stk">
 <thead>
@@ -325,30 +331,45 @@ table.t-wide.t10 math{font-size:1em}
 <li><span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Z</mi><mo>=</mo><mi>I</mi><mi mathvariant="normal">/</mi><msub><mi>y</mi><mrow><mi>m</mi><mi>a</mi><mi>x</mi></mrow></msub></mrow><annotation encoding="application/x-tex">Z=I/y_{max}</annotation></semantics></math></span>.</li>
 <li><span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><mo>=</mo><mi>M</mi><mi mathvariant="normal">/</mi><mi>Z</mi></mrow><annotation encoding="application/x-tex">\sigma=M/Z</annotation></semantics></math></span>.</li>
 </ol>
-<p><strong>Example (slides p9-11).</strong> 10.89 MPa.</p>
+<p><strong>Example (slides p9-11).</strong></p>
+<details class="show"><summary><span class="s">Show answer</span><span class="h">Hide answer</span></summary><div class="ans">
+<p>10.89 MPa.</p>
+</div></details>
 </section><section class="sec"><h2 id="m2">M2. Unsymmetric section</h2>
 <ol>
 <li>Centroid.</li>
 <li><span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>I</mi></mrow><annotation encoding="application/x-tex">I</annotation></semantics></math></span> by the parallel axis theorem.</li>
 <li>Stress at both extreme fibres.</li>
 </ol>
-<p><strong>Example (slides p23-26).</strong> <span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>+</mo><mn>76.0</mn></mrow><annotation encoding="application/x-tex">+76.0</annotation></semantics></math></span> and <span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>−</mo><mn>131.3</mn></mrow><annotation encoding="application/x-tex">-131.3</annotation></semantics></math></span> MPa; <span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mo>=</mo><mn>47.7</mn></mrow><annotation encoding="application/x-tex">R=47.7</annotation></semantics></math></span> m.</p>
+<p><strong>Example (slides p23-26).</strong></p>
+<details class="show"><summary><span class="s">Show answer</span><span class="h">Hide answer</span></summary><div class="ans">
+<p><span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>+</mo><mn>76.0</mn></mrow><annotation encoding="application/x-tex">+76.0</annotation></semantics></math></span> and <span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>−</mo><mn>131.3</mn></mrow><annotation encoding="application/x-tex">-131.3</annotation></semantics></math></span> MPa; <span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mo>=</mo><mn>47.7</mn></mrow><annotation encoding="application/x-tex">R=47.7</annotation></semantics></math></span> m.</p>
+</div></details>
 </section><section class="sec"><h2 id="m3">M3. Safe moment or load</h2>
 <ol>
 <li><span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>M</mi><mi>t</mi></msub><mo>=</mo><msub><mi>σ</mi><mi>t</mi></msub><mi>I</mi><mi mathvariant="normal">/</mi><msub><mi>y</mi><mi>t</mi></msub></mrow><annotation encoding="application/x-tex">M_t=\sigma_tI/y_t</annotation></semantics></math></span> and <span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>M</mi><mi>c</mi></msub><mo>=</mo><msub><mi>σ</mi><mi>c</mi></msub><mi>I</mi><mi mathvariant="normal">/</mi><msub><mi>y</mi><mi>c</mi></msub></mrow><annotation encoding="application/x-tex">M_c=\sigma_cI/y_c</annotation></semantics></math></span>.</li>
 <li>Take the smaller.</li>
 </ol>
-<p><strong>Example (QB Q23).</strong> 4.29 kN m, tension governs.</p>
+<p><strong>Example (<a href="Unit-2_Question-Bank-Solved.html#U2-Q023">QB Q23</a>).</strong></p>
+<details class="show"><summary><span class="s">Show answer</span><span class="h">Hide answer</span></summary><div class="ans">
+<p>4.29 kN m, tension governs.</p>
+</div></details>
 </section><section class="sec"><h2 id="m4">M4. Shear stress distribution</h2>
 <ol>
 <li><span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>I</mi></mrow><annotation encoding="application/x-tex">I</annotation></semantics></math></span> of the whole section.</li>
 <li>At each level: <span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Q</mi></mrow><annotation encoding="application/x-tex">Q</annotation></semantics></math></span> of the area beyond it, and <span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi></mrow><annotation encoding="application/x-tex">b</annotation></semantics></math></span>.</li>
 <li>At width changes compute both sides.</li>
 </ol>
-<p><strong>Example (slides p107-113).</strong> 1.58, 18.96 and 26.55 MPa.</p>
+<p><strong>Example (slides p107-113).</strong></p>
+<details class="show"><summary><span class="s">Show answer</span><span class="h">Hide answer</span></summary><div class="ans">
+<p>1.58, 18.96 and 26.55 MPa.</p>
+</div></details>
 </section><section class="sec"><h2 id="m5">M5. Fasteners in built-up beams</h2>
 <ol>
 <li><span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi><mo>=</mo><mi>V</mi><mi>Q</mi><mi mathvariant="normal">/</mi><mi>I</mi></mrow><annotation encoding="application/x-tex">q=VQ/I</annotation></semantics></math></span> with <span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Q</mi></mrow><annotation encoding="application/x-tex">Q</annotation></semantics></math></span> of the connected part.</li>
 <li>Spacing <span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>=</mo><mi>F</mi><mi mathvariant="normal">/</mi><mi>q</mi></mrow><annotation encoding="application/x-tex">s=F/q</annotation></semantics></math></span> (times the number of fasteners in a row).</li>
 </ol>
-<p><strong>Example (QB Q68).</strong> 18.3 mm.</p></section></main><a class="fab" href="#top">Top &uarr;</a></body></html>
+<p><strong>Example (<a href="Unit-2_Question-Bank-Solved.html#U2-Q068">QB Q68</a>).</strong></p>
+<details class="show"><summary><span class="s">Show answer</span><span class="h">Hide answer</span></summary><div class="ans">
+<p>18.3 mm.</p>
+</div></details></section></main><a class="fab" href="#top">Top &uarr;</a></body></html>
